@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # OMNI AI
 
@@ -7,7 +7,6 @@
 Plataforma de inteligência artificial para desenvolvimento, automação e produtividade.
 
 ![Yellow](https://img.shields.io/badge/-%23F7E58A-F7E58A?style=flat-square)
-![Lavender](https://img.shields.io/badge/-%23E9E1FA-E9E1FA?style=flat-square)
 
 </div>
 
