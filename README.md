@@ -4,25 +4,40 @@
 
 **Uma única inteligência. Infinitas possibilidades.**
 
-Plataforma de inteligência artificial para desenvolvimento, automação e produtividade.
+Plataforma de inteligência artificial criada para desenvolvedores, programadores e criadores.
 
-![Yellow](https://img.shields.io/badge/-%23F7E58A-F7E58A?style=flat-square)
+![Yellow](https://img.shields.io/badge/OMNI_AI-F7E58A?style=flat-square&labelColor=171719)
 
 </div>
 
 ---
 
-## Sobre
+> **Bem-vindo ao OMNI AI!**
+>
+> Um ambiente inteligente que reúne ferramentas de programação, criação de projetos, análise de código e automação em um só lugar.
+>
+> Desenvolvido para transformar ideias em projetos reais.
 
-O OMNI AI é uma plataforma desenvolvida para auxiliar programadores na criação de projetos, desenvolvimento de software e resolução de problemas técnicos.
+## Funcionalidades
 
-## Recursos
+- **AI Chat:** conversas com inteligência artificial.
+- **Multi-Model:** suporte a diferentes modelos de IA.
+- **Universal Builder:** criação automática de projetos.
+- **Code Assistant:** auxílio na escrita de código.
+- **Debugger:** identificação e correção de erros.
+- **File Master:** criação, leitura e edição de arquivos.
+- **Project Manager:** organização de projetos.
+- **Chat History:** armazenamento de conversas.
+- **Custom Profiles:** configurações personalizadas.
+- **API Manager:** gerenciamento da conexão com modelos.
+- **Backup System:** cópias de segurança.
+- **Export System:** exportação de informações e projetos.
 
-- Conversas com inteligência artificial.
-- Suporte a múltiplos modelos.
-- Criação automatizada de projetos.
-- Análise e depuração de código.
-- Gerenciamento de arquivos.
+## Tecnologias
+
+- Python
+- Groq API
+- SQLite
 
 ## Instalação
 
@@ -35,9 +50,11 @@ python main.py
 
 ## Comunidade
 
-Conheça a **BrazilDevs**, uma comunidade para desenvolvedores e entusiastas de tecnologia.
+**BrazilDevs**
 
-[Entrar na BrazilDevs](https://discord.gg/Rnsw7QW5y)
+Compartilhe projetos, conheça desenvolvedores e participe da comunidade.
+
+[Conhecer a BrazilDevs](https://discord.gg/Rnsw7QW5y)
 
 ---
 
