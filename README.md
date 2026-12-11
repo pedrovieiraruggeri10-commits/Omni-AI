@@ -1,32 +1,50 @@
 <div align="center">
 
-<img src="assets/omni-logo.png" width="105" alt="OMNI AI Logo">
+<!-- Coloque sua logo em assets/omni-logo.png -->
+<img src="assets/omni-logo.png" width="90" alt="OMNI AI">
 
 # OMNI AI
 
-**One Intelligence. Infinite Possibilities.**
+**Uma única inteligência. Infinitas possibilidades.**
 
 Plataforma de inteligência artificial para desenvolvimento, automação e produtividade.
 
-`#F7E58A` Amarelo suave · `#E9E1FA` Lavanda clara · `#FFFFFF` Branco · `#171719` Preto
+<br>
+
+<img src="https://img.shields.io/badge/AI-F7E58A?style=flat-square&labelColor=171719" />
+<img src="https://img.shields.io/badge/OPEN_SOURCE-E9E1FA?style=flat-square&labelColor=171719" />
+<img src="https://img.shields.io/badge/PYTHON-FFFFFF?style=flat-square&labelColor=171719" />
+
+<br><br>
+
+<a href="#installation">Instalação</a> ·
+<a href="#features">Recursos</a> ·
+<a href="https://discord.gg/Rnsw7QW5y">BrazilDevs</a>
+
+</div>
 
 ---
 
-## About
+## Sobre
 
-OMNI AI is an intelligent development platform designed to assist with programming, project creation, automation and technical workflows.
+O **OMNI AI** é uma plataforma de inteligência artificial desenvolvida para auxiliar programadores, desenvolvedores e criadores em tarefas técnicas, desenvolvimento de projetos e automação.
 
-## Features
+## Recursos
 
-- AI-powered conversations
-- Multiple AI model support
-- Universal project builder
-- Code analysis and debugging
-- Modular architecture
-- Custom configurations
-- Developer-focused tools
+<div align="center">
 
-## Tech Stack
+| Recurso | Descrição |
+|:---|:---|
+| AI Chat | Conversas com inteligência artificial |
+| Multi-Model | Suporte a múltiplos modelos |
+| Universal Builder | Criação automatizada de projetos |
+| Debugger | Análise e depuração de código |
+| File Master | Gerenciamento de arquivos |
+| Modular System | Arquitetura modular |
+
+</div>
+
+## Tecnologias
 
 - Python
 - Groq API
@@ -41,20 +59,22 @@ pip install -r requirements.txt
 python main.py
 ```
 
----
+## Comunidade
 
-## Community
+<div align="center">
 
-A tecnologia cresce quando desenvolvedores compartilham conhecimento.
+**Conheça a BrazilDevs.**
 
-**Conheça a BrazilDevs**, uma comunidade para desenvolvedores, criadores e entusiastas de tecnologia.
+Uma comunidade para desenvolvedores compartilharem conhecimento, projetos e experiências.
 
-[Visitar comunidade BrazilDevs](https://discord.gg/Rnsw7QW5y)
+<a href="https://discord.gg/Rnsw7QW5y">
+  <img src="https://img.shields.io/badge/CONHECER_BRAZILDEVS-F7E58A?style=for-the-badge&labelColor=171719&color=F7E58A" alt="BrazilDevs">
+</a>
 
----
+<br><br>
 
 <sub>OMNI AI © 2026</sub>
 
-*Intelligence without limits.*
+**Inteligência sem limites.**
 
 </div>
