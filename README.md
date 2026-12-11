@@ -1,9 +1,8 @@
-<div align="center">
+ <div align="center">
 
-<!-- Coloque sua logo em assets/omni-logo.png -->
-<img src="assets/omni-logo.png" width="90" alt="OMNI AI">
+<img src="assets/omni-banner.png" width="100%" alt="OMNI AI — Official Banner">
 
-# OMNI AI
+<br>
 
 **Uma única inteligência. Infinitas possibilidades.**
 
@@ -11,15 +10,14 @@ Plataforma de inteligência artificial para desenvolvimento, automação e produ
 
 <br>
 
-<img src="https://img.shields.io/badge/AI-F7E58A?style=flat-square&labelColor=171719" />
-<img src="https://img.shields.io/badge/OPEN_SOURCE-E9E1FA?style=flat-square&labelColor=171719" />
-<img src="https://img.shields.io/badge/PYTHON-FFFFFF?style=flat-square&labelColor=171719" />
+![Yellow](https://img.shields.io/badge/-%23F7E58A-F7E58A?style=flat-square)
+![Lavender](https://img.shields.io/badge/-%23E9E1FA-E9E1FA?style=flat-square)
+![White](https://img.shields.io/badge/-%23FFFFFF-FFFFFF?style=flat-square)
+![Black](https://img.shields.io/badge/-%23171719-171719?style=flat-square)
 
-<br><br>
+<br>
 
-<a href="#installation">Instalação</a> ·
-<a href="#features">Recursos</a> ·
-<a href="https://discord.gg/Rnsw7QW5y">BrazilDevs</a>
+[Recursos](#recursos) · [Instalação](#instalação) · [Comunidade](#comunidade)
 
 </div>
 
@@ -27,22 +25,20 @@ Plataforma de inteligência artificial para desenvolvimento, automação e produ
 
 ## Sobre
 
-O **OMNI AI** é uma plataforma de inteligência artificial desenvolvida para auxiliar programadores, desenvolvedores e criadores em tarefas técnicas, desenvolvimento de projetos e automação.
+O **OMNI AI** é uma plataforma de inteligência artificial voltada ao desenvolvimento de software, criação de projetos, automação e resolução de problemas técnicos.
+
+Seu objetivo é reunir ferramentas inteligentes em um único ambiente, tornando os fluxos de desenvolvimento mais simples e eficientes.
 
 ## Recursos
 
-<div align="center">
-
-| Recurso | Descrição |
+| Módulo | Descrição |
 |:---|:---|
 | AI Chat | Conversas com inteligência artificial |
-| Multi-Model | Suporte a múltiplos modelos |
-| Universal Builder | Criação automatizada de projetos |
-| Debugger | Análise e depuração de código |
-| File Master | Gerenciamento de arquivos |
-| Modular System | Arquitetura modular |
-
-</div>
+| Multi-Model | Suporte a diferentes modelos de IA |
+| Universal Builder | Geração automatizada de projetos |
+| Debugger | Análise e correção de erros |
+| File Master | Criação e gerenciamento de arquivos |
+| Modular System | Arquitetura modular e expansível |
 
 ## Tecnologias
 
@@ -50,31 +46,54 @@ O **OMNI AI** é uma plataforma de inteligência artificial desenvolvida para au
 - Groq API
 - SQLite
 
-## Installation
+## Instalação
+
+Clone o repositório:
 
 ```bash
 git clone YOUR_REPOSITORY_URL
+```
+
+Entre na pasta:
+
+```bash
 cd OMNI-AI
+```
+
+Instale as dependências:
+
+```bash
 pip install -r requirements.txt
+```
+
+Execute:
+
+```bash
 python main.py
 ```
 
 ## Comunidade
 
+### BrazilDevs
+
+Desenvolvedores crescem compartilhando conhecimento, experiências e projetos.
+
+Se você gosta de tecnologia, programação e desenvolvimento, venha conhecer a BrazilDevs.
+
 <div align="center">
 
-**Conheça a BrazilDevs.**
+**BrazilDevs — Uma comunidade para quem constrói.**
 
-Uma comunidade para desenvolvedores compartilharem conhecimento, projetos e experiências.
+[Entrar na comunidade](https://discord.gg/Rnsw7QW5y)
 
-<a href="https://discord.gg/Rnsw7QW5y">
-  <img src="https://img.shields.io/badge/CONHECER_BRAZILDEVS-F7E58A?style=for-the-badge&labelColor=171719&color=F7E58A" alt="BrazilDevs">
-</a>
+</div>
 
-<br><br>
+---
 
-<sub>OMNI AI © 2026</sub>
+<div align="center">
 
-**Inteligência sem limites.**
+**OMNI AI © 2026**
+
+*Intelligence without limits.*
 
 </div>
