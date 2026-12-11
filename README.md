@@ -38,14 +38,6 @@ O OMNI AI é uma plataforma de inteligência artificial criada para auxiliar no 
 ![SQLite](https://img.shields.io/badge/SQLite-FFFFFF?style=flat-square&labelColor=171719)
 ![Groq](https://img.shields.io/badge/Groq-F7E58A?style=flat-square&labelColor=171719)
 
-## Instalação
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd OMNI-AI
-pip install -r requirements.txt
-python main.py
-```
 
 ## Comunidade
 
